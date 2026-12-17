@@ -1,0 +1,1230 @@
+{
+  "Version": 1,
+  "Name": "Claude-chan (4K 49-Part)",
+  "ModelID": "claude-chan-v95-49part-opensource",
+  "FileReferences": {
+    "Icon": "",
+    "Model": "claude_chan.model3.json",
+    "IdleAnimation": "",
+    "IdleAnimationWhenTrackingLost": ""
+  },
+  "ModelSaveMetadata": {
+    "LastSavedVTubeStudioVersion": "1.29.0",
+    "LastSavedPlatform": "Steam",
+    "LastSavedDateUTC": "2026-12-17"
+  },
+  "SavedModelPosition": {
+    "Position": {
+      "x": 0.0,
+      "y": -2.5,
+      "z": 0.0
+    },
+    "Rotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  },
+  "ModelPositionMovement": {
+    "Use": true,
+    "X": 6,
+    "Y": 8,
+    "Z": 11,
+    "SmoothingX": 10,
+    "SmoothingY": 10,
+    "SmoothingZ": 10
+  },
+  "PhysicsSettings": {
+    "Use": true,
+    "UseLegacyPhysics": false,
+    "Live2DPhysicsFPS": 3,
+    "PhysicsStrength": 50,
+    "WindStrength": 10,
+    "DraggingPhysicsStrength": 0
+  },
+  "GeneralSettings": {
+    "TimeUntilTrackingLostIdleAnimation": 0.0,
+    "WorkshopSharingForbidden": false,
+    "EnableExpressionSaving": false
+  },
+  "ParameterSettings": [
+    {
+      "Name": "Face Left/Right Rotation",
+      "Input": "FaceAngleX",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -30,
+      "OutputRangeUpper": 30,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleX",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Name": "Face Up/Down Rotation",
+      "Input": "FaceAngleY",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -30,
+      "OutputRangeUpper": 30,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleY",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Name": "Face Lean Rotation",
+      "Input": "FaceAngleZ",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -30,
+      "OutputRangeUpper": 30,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleZ",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Name": "Body Rotation X",
+      "Input": "FaceAngleX",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -10,
+      "OutputRangeUpper": 10,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleX",
+      "Smoothing": 22,
+      "Minimized": false
+    },
+    {
+      "Name": "Body Rotation Y",
+      "Input": "FaceAngleY",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -6,
+      "OutputRangeUpper": 6,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleY",
+      "Smoothing": 22,
+      "Minimized": false
+    },
+    {
+      "Name": "Body Rotation Z",
+      "Input": "FaceAngleZ",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -10,
+      "OutputRangeUpper": 10,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleZ",
+      "Smoothing": 22,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye Open Left",
+      "Input": "EyeOpenLeft",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1.25,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeLOpen",
+      "Smoothing": 10,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye Open Right",
+      "Input": "EyeOpenRight",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1.25,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeROpen",
+      "Smoothing": 10,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye Smile Left",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0.3,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeLSmile",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye Smile Right",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0.3,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeRSmile",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye X",
+      "Input": "EyeLeftX",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallX",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Eye Y",
+      "Input": "EyeLeftY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Brow Height Left",
+      "Input": "BrowLeftY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowLY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Brow Height Right",
+      "Input": "BrowRightY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowRY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Brow Form Left",
+      "Input": "Brows",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowLForm",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Brow Form Right",
+      "Input": "Brows",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowRForm",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Mouth Open",
+      "Input": "MouthOpen",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthOpenY",
+      "Smoothing": 8,
+      "Minimized": false
+    },
+    {
+      "Name": "Mouth Smile",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthForm",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Name": "Cheek Puff",
+      "Input": "CheekPuff",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamCheekPuff",
+      "Smoothing": 10,
+      "Minimized": false
+    },
+    {
+      "Name": "Auto Breath",
+      "Input": "",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": false,
+      "ClampOutput": false,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBreath",
+      "Smoothing": 10,
+      "Minimized": false
+    }
+  ],
+  "Hotkeys": [
+    {
+      "HotkeyID": "claude_chan_expr_01",
+      "Name": "B02 平静 (Calm)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B02_calm.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F1",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_02",
+      "Name": "B01 自然微笑 (Gentle Smile)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B01_smile.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F2",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_03",
+      "Name": "B03 惊讶 (Surprised)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B03_surprised.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F3",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_04",
+      "Name": "B04 害羞 (Shy)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B04_shy.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F4",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_05",
+      "Name": "B05 鼓腮 (Pout Puff)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B05_puff.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F5",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_06",
+      "Name": "B06 闭眼轻笑 (Closed Smile)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B06_closed_smile.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F6",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_07",
+      "Name": "B07 认真 (Serious)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B07_focused.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F7",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_08",
+      "Name": "B08 委屈 (Grieved)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B08_grieved.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F8",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "HotkeyID": "claude_chan_expr_09",
+      "Name": "俏皮眨眼 (Wink)",
+      "Action": "ToggleExpression",
+      "File": "expressions/B09_wink.exp3.json",
+      "Folder": "",
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "TwitchTriggers": {
+        "Active": false,
+        "CooldownActive": false,
+        "CooldownSeconds": 30.0,
+        "ResetActive": false,
+        "HideModelSeconds": 0.0,
+        "ResetPhysics": false,
+        "ResetMoveModel": false,
+        "CustomRedeemName": "",
+        "CustomRedeemID": "",
+        "SubActive": false,
+        "SubMonths": 1,
+        "GiftSubActive": false,
+        "GiftSubCount": 1,
+        "BitActive": false,
+        "BitCount": 100,
+        "FollowActive": false,
+        "RaidActive": false,
+        "RaidViewerCount": 1,
+        "TextCommandActive": false,
+        "TextCommand": "",
+        "TextCommandModsOnly": false,
+        "TextCommandSubsOnly": false,
+        "TextCommandVIPsOnly": false,
+        "TextCommandExactMatch": false
+      },
+      "Triggers": {
+        "Trigger1": "F9",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": true,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "FadeSecondsAmount": 0.35,
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    }
+  ],
+  "HotkeySettings": {
+    "UseOnScreenHotkeys": false,
+    "UseKeyboardHotkeys": true,
+    "SendOnScreenHotkeysToPC": true,
+    "OnScreenHotkeyAlpha": 75
+  },
+  "ArtMeshDetails": {
+    "ArtMeshesExcludedFromPinning": [],
+    "ArtMeshesThatNeedAntonym": [],
+    "ArtMeshMultiplyAndScreenColors": []
+  },
+  "PhysicsCustomizationSettings": {
+    "PhysicsMultipliersPerPhysicsGroup": [],
+    "WindMultipliersPerPhysicsGroup": [],
+    "DraggingMultipliersPerPhysicsGroup": []
+  }
+}

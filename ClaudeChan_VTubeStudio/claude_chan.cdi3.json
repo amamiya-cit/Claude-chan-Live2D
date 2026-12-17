@@ -1,0 +1,223 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左眼 开闭"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左眼 微笑"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右眼 开闭"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右眼 微笑"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "眼珠 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "眼珠 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉 上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉 上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉 左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉 左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉 角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉 角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉 変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉 変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "嘴 变形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "嘴 开闭"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "脸颊泛红"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "身体旋转 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "身体旋转 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "身体旋转 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "摇动 前发"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "摇动 侧发"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "摇动 后发"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "18_FrontHair_Acc"
+		},
+		{
+			"Id": "Part2",
+			"Name": "17_SideHair_L"
+		},
+		{
+			"Id": "Part3",
+			"Name": "16_SideHair_R"
+		},
+		{
+			"Id": "Part4",
+			"Name": "15_Brow_L"
+		},
+		{
+			"Id": "Part5",
+			"Name": "14_Brow_R"
+		},
+		{
+			"Id": "Part6",
+			"Name": "13_Mouth"
+		},
+		{
+			"Id": "Part7",
+			"Name": "12_Eye_L"
+		},
+		{
+			"Id": "Part8",
+			"Name": "11_Eye_R"
+		},
+		{
+			"Id": "Part9",
+			"Name": "10_Nose"
+		},
+		{
+			"Id": "Part10",
+			"Name": "09_Face"
+		},
+		{
+			"Id": "Part11",
+			"Name": "08_Ear_L"
+		},
+		{
+			"Id": "Part12",
+			"Name": "07_Ear_R"
+		},
+		{
+			"Id": "Part13",
+			"Name": "06_UpperBodice"
+		},
+		{
+			"Id": "Part14",
+			"Name": "05_Arms"
+		},
+		{
+			"Id": "Part15",
+			"Name": "04_Skirt"
+		},
+		{
+			"Id": "Part16",
+			"Name": "03_Neck"
+		},
+		{
+			"Id": "Part17",
+			"Name": "02_BodyBack_Boots"
+		},
+		{
+			"Id": "Part18",
+			"Name": "01_BackHair"
+		},
+		{
+			"Id": "Eyeball_L",
+			"Name": "Eyeball_L"
+		},
+		{
+			"Id": "Eyeball_R",
+			"Name": "Eyeball_R"
+		}
+	]
+}

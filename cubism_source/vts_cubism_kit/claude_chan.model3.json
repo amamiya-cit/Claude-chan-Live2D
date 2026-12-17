@@ -1,0 +1,66 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "claude_chan.moc3",
+    "Textures": [
+      "claude_chan.2048/texture_00.png"
+    ],
+    "Physics": "claude_chan.physics3.json",
+    "DisplayInfo": "claude_chan.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "B02_calm",
+        "File": "expressions/B02_calm.exp3.json"
+      },
+      {
+        "Name": "B01_smile",
+        "File": "expressions/B01_smile.exp3.json"
+      },
+      {
+        "Name": "B03_surprised",
+        "File": "expressions/B03_surprised.exp3.json"
+      },
+      {
+        "Name": "B04_shy",
+        "File": "expressions/B04_shy.exp3.json"
+      },
+      {
+        "Name": "B05_puff",
+        "File": "expressions/B05_puff.exp3.json"
+      },
+      {
+        "Name": "B06_closed_smile",
+        "File": "expressions/B06_closed_smile.exp3.json"
+      },
+      {
+        "Name": "B07_focused",
+        "File": "expressions/B07_focused.exp3.json"
+      },
+      {
+        "Name": "B08_grieved",
+        "File": "expressions/B08_grieved.exp3.json"
+      },
+      {
+        "Name": "B09_wink",
+        "File": "expressions/B09_wink.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

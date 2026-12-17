@@ -1,0 +1,435 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "ParamGroupHead",
+      "Name": "头部左右转 X"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "ParamGroupHead",
+      "Name": "头部上下抬 Y"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "ParamGroupHead",
+      "Name": "头部倾斜 Z"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼开合"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼开合"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼微笑"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼微笑"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "ParamGroupEyes",
+      "Name": "眼球水平 X"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "ParamGroupEyes",
+      "Name": "眼球垂直 Y"
+    },
+    {
+      "Id": "ParamEyeStarry",
+      "GroupId": "ParamGroupEyes",
+      "Name": "星星眼"
+    },
+    {
+      "Id": "ParamEyeMoist",
+      "GroupId": "ParamGroupEyes",
+      "Name": "眼眶水光 (B08)"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉上下"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉上下"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉倾角"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉倾角"
+    },
+    {
+      "Id": "ParamBrowLForm",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉变形"
+    },
+    {
+      "Id": "ParamBrowRForm",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉变形"
+    },
+    {
+      "Id": "ParamBrowInnerBias",
+      "GroupId": "ParamGroupBrows",
+      "Name": "眉头起伏 (B07/B08)"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "ParamGroupMouth",
+      "Name": "张口幅度"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘴角微笑/抿唇"
+    },
+    {
+      "Id": "ParamMouthFunnel",
+      "GroupId": "ParamGroupMouth",
+      "Name": "圆唇 (O)"
+    },
+    {
+      "Id": "ParamMouthPucker",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘟嘴 (U)"
+    },
+    {
+      "Id": "ParamMouthPuffClosed",
+      "GroupId": "ParamGroupMouth",
+      "Name": "鼓腮闭唇 (B05)"
+    },
+    {
+      "Id": "ParamMouthSad",
+      "GroupId": "ParamGroupMouth",
+      "Name": "委屈闭唇 (B08)"
+    },
+    {
+      "Id": "ParamCheekPuff",
+      "GroupId": "ParamGroupMouth",
+      "Name": "脸颊鼓腮 (B05)"
+    },
+    {
+      "Id": "ParamCheek",
+      "GroupId": "ParamGroupMouth",
+      "Name": "脸颊红晕"
+    },
+    {
+      "Id": "ParamBlushDetail",
+      "GroupId": "ParamGroupMouth",
+      "Name": "害羞斜纹 (B04)"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体左右 X"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体前后 Y"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体侧倾 Z"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "ParamGroupBody",
+      "Name": "自然呼吸"
+    },
+    {
+      "Id": "ParamHairFront",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前刘海摆动"
+    },
+    {
+      "Id": "ParamHairSide1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发中段"
+    },
+    {
+      "Id": "ParamHairSide2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发发梢"
+    },
+    {
+      "Id": "ParamHairBack1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发中段"
+    },
+    {
+      "Id": "ParamHairBack2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发发尾"
+    },
+    {
+      "Id": "ParamAhoge",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "头顶发丝"
+    },
+    {
+      "Id": "ParamCatEarBounce",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "菊花发饰弹跳"
+    },
+    {
+      "Id": "ParamSkirtSway",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裙摆物理"
+    },
+    {
+      "Id": "ParamRibbonSway",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "腰带与流苏物理"
+    }
+  ],
+  "ParameterGroups": [
+    {
+      "Id": "ParamGroupHead",
+      "GroupId": "",
+      "Name": "头部 Head"
+    },
+    {
+      "Id": "ParamGroupEyes",
+      "GroupId": "",
+      "Name": "眼部 Eyes"
+    },
+    {
+      "Id": "ParamGroupBrows",
+      "GroupId": "",
+      "Name": "眉毛 Brows"
+    },
+    {
+      "Id": "ParamGroupMouth",
+      "GroupId": "",
+      "Name": "口部与腮红 Mouth & Cheek"
+    },
+    {
+      "Id": "ParamGroupBody",
+      "GroupId": "",
+      "Name": "身体 Body"
+    },
+    {
+      "Id": "ParamGroupPhysics",
+      "GroupId": "",
+      "Name": "物理 Physics"
+    }
+  ],
+  "Parts": [
+    {
+      "Id": "Part_back_hair",
+      "Name": "赤橙大波浪长后发（三段摆锤）"
+    },
+    {
+      "Id": "Part_body_inner",
+      "Name": "内搭躯干、披肩后衬与系带短靴"
+    },
+    {
+      "Id": "Part_neck_shadow",
+      "Name": "动态下颌颈影"
+    },
+    {
+      "Id": "Part_skirt_pleated",
+      "Name": "三片式金纹百褶长裙与菊花结"
+    },
+    {
+      "Id": "Part_arm_L",
+      "Name": "左臂泡泡袖与交叉系带束袖"
+    },
+    {
+      "Id": "Part_arm_R",
+      "Name": "右臂泡泡袖与交叉系带束袖"
+    },
+    {
+      "Id": "Part_bodice_overlay",
+      "Name": "荷叶边高领、菊花披肩与黑金束腰"
+    },
+    {
+      "Id": "Part_tassel_skirt",
+      "Name": "金环腰链与橘红金纹长飘带"
+    },
+    {
+      "Id": "Part_tassel_chest",
+      "Name": "领口橙菊胸针与黑金缎带领结"
+    },
+    {
+      "Id": "Part_ear_R",
+      "Name": "右耳与金色流苏耳坠"
+    },
+    {
+      "Id": "Part_ear_L",
+      "Name": "左耳与金色流苏耳坠"
+    },
+    {
+      "Id": "Part_face_base",
+      "Name": "官设手绘瓷白脸底（4K 超清）"
+    },
+    {
+      "Id": "Part_face_blush_detail",
+      "Name": "害羞斜线红晕质感（B04）"
+    },
+    {
+      "Id": "Part_nose",
+      "Name": "鼻尖（高景深视差）"
+    },
+    {
+      "Id": "Part_eye_R_sclera",
+      "Name": "右眼眼白（蒙版）"
+    },
+    {
+      "Id": "Part_eye_L_sclera",
+      "Name": "左眼眼白（蒙版）"
+    },
+    {
+      "Id": "Part_eye_R_iris",
+      "Name": "右眼 4K 手绘琥珀金虹膜"
+    },
+    {
+      "Id": "Part_eye_L_iris",
+      "Name": "左眼 4K 手绘琥珀金虹膜"
+    },
+    {
+      "Id": "Part_eye_R_highlight_sub",
+      "Name": "右眼蜜金下沿光晕"
+    },
+    {
+      "Id": "Part_eye_L_highlight_sub",
+      "Name": "左眼蜜金下沿光晕"
+    },
+    {
+      "Id": "Part_eye_R_highlight_main",
+      "Name": "右眼晶莹主高光"
+    },
+    {
+      "Id": "Part_eye_L_highlight_main",
+      "Name": "左眼晶莹主高光"
+    },
+    {
+      "Id": "Part_eye_R_starry",
+      "Name": "右眼暖金星芒高光"
+    },
+    {
+      "Id": "Part_eye_L_starry",
+      "Name": "左眼暖金星芒高光"
+    },
+    {
+      "Id": "Part_eye_R_moist",
+      "Name": "右眼下睑水光雾泽（B08）"
+    },
+    {
+      "Id": "Part_eye_L_moist",
+      "Name": "左眼下睑水光雾泽（B08）"
+    },
+    {
+      "Id": "Part_eye_R_lashes_lower",
+      "Name": "右眼纤细下睫毛"
+    },
+    {
+      "Id": "Part_eye_L_lashes_lower",
+      "Name": "左眼纤细下睫毛"
+    },
+    {
+      "Id": "Part_eye_R_lashes_upper",
+      "Name": "右眼红棕尾垂眼上睫毛（4K）"
+    },
+    {
+      "Id": "Part_eye_L_lashes_upper",
+      "Name": "左眼红棕尾垂眼上睫毛（4K）"
+    },
+    {
+      "Id": "Part_eye_R_crease",
+      "Name": "右眼双眼皮褶皱"
+    },
+    {
+      "Id": "Part_eye_L_crease",
+      "Name": "左眼双眼皮褶皱"
+    },
+    {
+      "Id": "Part_eye_R_closed",
+      "Name": "右眼闭眼轻笑羽睫"
+    },
+    {
+      "Id": "Part_eye_L_closed",
+      "Name": "左眼闭眼轻笑羽睫"
+    },
+    {
+      "Id": "Part_mouth_cavity",
+      "Name": "口腔内壁（蒙版）"
+    },
+    {
+      "Id": "Part_mouth_tongue",
+      "Name": "舌头（蒙版裁剪）"
+    },
+    {
+      "Id": "Part_mouth_teeth",
+      "Name": "上排牙齿"
+    },
+    {
+      "Id": "Part_mouth_lip_open",
+      "Name": "张口唇线（A/I/E）"
+    },
+    {
+      "Id": "Part_mouth_pout",
+      "Name": "惊讶/圆唇（O/U）"
+    },
+    {
+      "Id": "Part_mouth_closed",
+      "Name": "官设手绘静谧闭唇（4K）"
+    },
+    {
+      "Id": "Part_mouth_puff_closed",
+      "Name": "鼓腮抿紧小嘴（B05）"
+    },
+    {
+      "Id": "Part_mouth_grieved",
+      "Name": "委屈微抿下弯唇（B08）"
+    },
+    {
+      "Id": "Part_brow_R",
+      "Name": "右暖橘细眉"
+    },
+    {
+      "Id": "Part_brow_L",
+      "Name": "左暖橘细眉"
+    },
+    {
+      "Id": "Part_hair_side_R",
+      "Name": "右侧垂落胸前长鬓发"
+    },
+    {
+      "Id": "Part_hair_side_L",
+      "Name": "左侧垂落胸前长鬓发"
+    },
+    {
+      "Id": "Part_hair_bangs",
+      "Name": "官设顺滑大簇刘海（4K 原生透明）"
+    },
+    {
+      "Id": "Part_flower_ornament_L",
+      "Name": "橙菊花饰、黑金蝴蝶结与流苏"
+    },
+    {
+      "Id": "Part_ahoge",
+      "Name": "头顶灵动发丝"
+    }
+  ]
+}
